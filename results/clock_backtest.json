@@ -1,0 +1,206 @@
+{
+  "as_of": "2025-12-01",
+  "restaurants_waiting": 20620,
+  "h30": {
+    "base_rate": 0.0556,
+    "posted_rule": {
+      "brier": 0.5072,
+      "auc": 0.7216,
+      "top10pct_hit_rate": 0.0921,
+      "mean_pred": 0.5604,
+      "flagged_due": 11556,
+      "hit_rate_when_flagged": 0.0971,
+      "hit_rate_when_not_flagged": 0.0026
+    },
+    "km_city": {
+      "brier": 0.0454,
+      "auc": 0.8408,
+      "top10pct_hit_rate": 0.2643,
+      "mean_pred": 0.0527
+    },
+    "km_band": {
+      "brier": 0.0452,
+      "auc": 0.8728,
+      "top10pct_hit_rate": 0.2726,
+      "mean_pred": 0.0539
+    },
+    "km_band_boro": {
+      "brier": 0.0451,
+      "auc": 0.8741,
+      "top10pct_hit_rate": 0.2827,
+      "mean_pred": 0.0542
+    }
+  },
+  "h30_calibration": [
+    {
+      "dec": 0,
+      "pred": 0.0003,
+      "actual": 0.0029,
+      "n": 2062
+    },
+    {
+      "dec": 1,
+      "pred": 0.0008,
+      "actual": 0.0005,
+      "n": 2062
+    },
+    {
+      "dec": 2,
+      "pred": 0.0015,
+      "actual": 0.001,
+      "n": 2062
+    },
+    {
+      "dec": 3,
+      "pred": 0.0052,
+      "actual": 0.0034,
+      "n": 2062
+    },
+    {
+      "dec": 4,
+      "pred": 0.0212,
+      "actual": 0.0131,
+      "n": 2062
+    },
+    {
+      "dec": 5,
+      "pred": 0.0348,
+      "actual": 0.0296,
+      "n": 2062
+    },
+    {
+      "dec": 6,
+      "pred": 0.0474,
+      "actual": 0.0272,
+      "n": 2062
+    },
+    {
+      "dec": 7,
+      "pred": 0.0676,
+      "actual": 0.0509,
+      "n": 2062
+    },
+    {
+      "dec": 8,
+      "pred": 0.1327,
+      "actual": 0.1445,
+      "n": 2062
+    },
+    {
+      "dec": 9,
+      "pred": 0.23,
+      "actual": 0.2827,
+      "n": 2062
+    }
+  ],
+  "h90": {
+    "base_rate": 0.1566,
+    "posted_rule": {
+      "brier": 0.5343,
+      "auc": 0.6793,
+      "top10pct_hit_rate": 0.2294,
+      "mean_pred": 0.6879,
+      "flagged_due": 14185,
+      "hit_rate_when_flagged": 0.2255,
+      "hit_rate_when_not_flagged": 0.0048
+    },
+    "km_city": {
+      "brier": 0.1008,
+      "auc": 0.8206,
+      "top10pct_hit_rate": 0.6023,
+      "mean_pred": 0.1636
+    },
+    "km_band": {
+      "brier": 0.0994,
+      "auc": 0.8545,
+      "top10pct_hit_rate": 0.5727,
+      "mean_pred": 0.1658
+    },
+    "km_band_boro": {
+      "brier": 0.0996,
+      "auc": 0.8547,
+      "top10pct_hit_rate": 0.5572,
+      "mean_pred": 0.1674
+    }
+  },
+  "h90_calibration": [
+    {
+      "dec": 0,
+      "pred": 0.0018,
+      "actual": 0.0073,
+      "n": 2062
+    },
+    {
+      "dec": 1,
+      "pred": 0.0034,
+      "actual": 0.0019,
+      "n": 2062
+    },
+    {
+      "dec": 2,
+      "pred": 0.0085,
+      "actual": 0.0063,
+      "n": 2062
+    },
+    {
+      "dec": 3,
+      "pred": 0.0477,
+      "actual": 0.0369,
+      "n": 2062
+    },
+    {
+      "dec": 4,
+      "pred": 0.0905,
+      "actual": 0.0679,
+      "n": 2062
+    },
+    {
+      "dec": 5,
+      "pred": 0.1197,
+      "actual": 0.1106,
+      "n": 2062
+    },
+    {
+      "dec": 6,
+      "pred": 0.1657,
+      "actual": 0.1358,
+      "n": 2062
+    },
+    {
+      "dec": 7,
+      "pred": 0.2728,
+      "actual": 0.2255,
+      "n": 2062
+    },
+    {
+      "dec": 8,
+      "pred": 0.4186,
+      "actual": 0.4171,
+      "n": 2062
+    },
+    {
+      "dec": 9,
+      "pred": 0.5455,
+      "actual": 0.5572,
+      "n": 2062
+    }
+  ],
+  "overdue_vs_posted_window_end": {
+    "0-13": 3674,
+    "14-27": 2253,
+    "28+": 2551
+  },
+  "waiting_by_band": {
+    "0-13": 12602,
+    "28+": 4041,
+    "14-27": 3977
+  },
+  "reinspection_lag_days": {
+    "n": 16679,
+    "p25": 49.0,
+    "median": 107.0,
+    "p75": 199.0,
+    "share_within_30d": 0.1018,
+    "share_over_90d": 0.5583
+  }
+}

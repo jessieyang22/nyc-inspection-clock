@@ -1,0 +1,17 @@
+code,cited_prior,p_next_if_cited,p_next_if_not,lift,description
+04A,796,0.294,0.064,4.57,Food Protection Certificate (FPC) not held by manager or supervisor of food operations.
+02B,1522,0.377,0.138,2.72,Hot TCS food item not held at or above 140 °F.
+04L,1467,0.327,0.128,2.55,Evidence of mice or live mice in establishment's food or non-food areas.
+05D,506,0.136,0.06,2.27,"No hand washing facility in or adjacent to toilet room or within 25 feet of a food preparation, food service o"
+10G,616,0.165,0.078,2.11,"Dishwashing and ware washing: Cleaning and sanitizing of tableware, including dishes, utensils, and equipment "
+04H,668,0.139,0.067,2.06,"Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance "
+06E,509,0.119,0.063,1.89,"Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored."
+04N,1155,0.201,0.116,1.73,Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food
+06A,514,0.095,0.056,1.71,Personal cleanliness is inadequate. Outer garment soiled with possible contaminant. Effective hair restraint n
+08A,2524,0.403,0.238,1.69,"Establishment is not free of harborage or conditions conducive to rodents, insects or other pests."
+02G,1823,0.344,0.207,1.66,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 
+06D,1925,0.329,0.213,1.54,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when "
+06C,1803,0.307,0.207,1.48,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation,"
+06F,549,0.087,0.069,1.27,"Wiping cloths not stored clean and dry, or in a sanitizing solution, between uses."
+10B,1825,0.273,0.233,1.17,Anti-siphonage or back-flow prevention device not provided where required; equipment or floor not properly dra
+10F,4215,0.552,0.516,1.07,"Non-food contact surface or equipment made of unacceptable material, not kept clean, or not properly sealed, r"

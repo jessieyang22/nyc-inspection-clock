@@ -1,0 +1,26 @@
+{
+  "citywide": {
+    "recall_at_5": 0.4935,
+    "precision_at_5": 0.3151,
+    "any_hit_at_5": 0.8732
+  },
+  "cuisine": {
+    "recall_at_5": 0.5096,
+    "precision_at_5": 0.3243,
+    "any_hit_at_5": 0.8826
+  },
+  "history": {
+    "recall_at_5": 0.4694,
+    "precision_at_5": 0.2986,
+    "any_hit_at_5": 0.8455
+  },
+  "blend": {
+    "recall_at_5": 0.5212,
+    "precision_at_5": 0.3309,
+    "any_hit_at_5": 0.8886
+  },
+  "n_train_pairs": 7983,
+  "n_test_pairs": 20605,
+  "mean_codes_next": 3.42,
+  "repeat_any_code": 0.6249
+}
